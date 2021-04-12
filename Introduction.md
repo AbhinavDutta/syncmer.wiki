@@ -8,7 +8,7 @@ wp/w - window length<br/>
 FSx - fraction of conserved submers at identity= x%<br/>
 FLx - the number of positions appearing in conserved submers divided by the length of the sequence<br/>
 
-Experimental results <br/>
+
 
 
 
