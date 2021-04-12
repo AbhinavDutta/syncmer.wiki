@@ -1,5 +1,5 @@
-Meaning of various parameters :
-k - length of k-mer
+Meaning of various parameters : 
+k - length of k-mer <\n>
 s - length of s-mer
 c - compression factor (1/density)
 depth - the mean number of k-mers covering a letter
